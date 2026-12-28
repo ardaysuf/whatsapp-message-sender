@@ -18,3 +18,7 @@ You need a JDK, the OkHttp library with its dependencies on the class path, and 
 3. Type a message and press **Send**.
 
 Do not commit your real token. Anyone who has it can send messages from your account.
+
+## License
+
+Released under the [MIT License](LICENSE).
